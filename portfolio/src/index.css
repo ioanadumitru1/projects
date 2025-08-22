@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-orange: #a74f1e;
+  --color-white: #f3e9e4;
+  --color-black: #1b0a03;
+  --color-ph-orange: oklch(0.5305 0.1306 46.16 / 40%);
+  --color-ph-white: oklch(0.9405 0.0128 48.59 / 70%);
+  --color-ph-black: oklch(0.169 0.0344 48.12 / 70%);
+
+  --font-darker-grotesque: Darker Grotesque;
+  --font-montserrat: Montserrat;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-white);
+  background-image: url("images/hero-bg.png");
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-darker-grotesque);
+}
+
+p {
+  font-family: var(--font-montserrat);
+}
+
+nav {
+  background-color: var(--color-white);
+  display: flex;
+  border: 1px solid var(--color-orange);
+  border-bottom-left-radius: 16px;
+  border-bottom-right-radius: 16px;
+  width: fit-content;
+  padding: 0 16px;
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+li {
+  font-family: var(--font-darker-grotesque);
+  color: var(--color-orange);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px 24px;
+}
+
+li:hover {
+  border-bottom: 2px solid var(--color-orange);
+  font-weight: 800;
+}
+.active {
+  border-bottom: 2px solid var(--color-orange);
+  font-weight: 800;
+}
+
+.stroke {
+  -webkit-text-stroke: 1px var(--color-orange);
+  text-shadow: var(--color-orange) -3px 4px;
+}
+
+.about-bg {
+  background-image: url("./images/about-me-bg.png");
+  background-size: conatin;
+  background-repeat: no-repeat;
+}
